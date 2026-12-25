@@ -1,3 +1,3 @@
-Drop the official logo files here (SVG preferred, PNG also works) with these exact names:
-photoshop, illustrator, figma, after-effects, premiere, blender  (e.g. photoshop.svg)
-Until a file exists, a simple monogram tile is shown.
+Drop the official logo files here (SVG preferred) with these exact names:
+photoshop, illustrator, figma, after-effects, premiere, blender, claude-design, kling, chatgpt, google-flow, magnific  (e.g. photoshop.svg)
+Until a file exists, an online logo or a simple monogram tile is shown.
